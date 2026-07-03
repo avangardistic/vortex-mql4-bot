@@ -1,4 +1,3 @@
-```markdown
 # Vortex Trend EA - Professional MQL4 Expert Advisor
 
 [![Version](https://img.shields.io/badge/version-2.60-blue.svg)](https://github.com/avangardistic/vortex-trend-ea)
