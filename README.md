@@ -1,14 +1,15 @@
+```markdown
 # Vortex Trend EA - Professional MQL4 Expert Advisor
 
 [![Version](https://img.shields.io/badge/version-2.60-blue.svg)](https://github.com/avangardistic/vortex-trend-ea)
 [![MQL4](https://img.shields.io/badge/MQL4-Build%201400%2B-green.svg)](https://www.metatrader4.com)
-[![License](https://img.shields.io/badge/license-Proprietary-red.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## 📊 Overview
 
 **Vortex Trend EA** is a professional Expert Advisor for MetaTrader 4 that trades exclusively using the Pure Vortex Trend strategy with Russian Edition logic. This EA implements the complete Vortex Indicator with EMA crossovers, trend strength detection, and advanced trade management.
 
-> ⚠️ **Important**: This is a commercial product with built-in license management. For licensing inquiries, contact the author.
+> 💡 **Free & Open Source** - This EA is released under the MIT License. Feel free to use, modify, and distribute it.
 
 ## 🚀 Features
 
@@ -31,17 +32,16 @@
 - **New Candle Only Signals** - Signals generated only on closed candles
 - **No Repainting** - Reliable, stable signals
 - **Lightweight & Optimized** - Minimal CPU usage
-- **Built-in License System** - Time-based license management
+- **Full Debug Mode** - Detailed logging for troubleshooting
 
 ## 📋 Requirements
 
 - **MetaTrader 4** (Build 1400 or higher)
 - **Windows** operating system
-- **Internet connection** (for license verification)
 
 ## ⚙️ Installation
 
-1. Download the `VortexTrend.mq4` or `VortexTrend.ex4` file
+1. Download the `VortexTrend.mq4` file
 2. Open MetaTrader 4
 3. Navigate to **File** → **Open Data Folder**
 4. Go to **MQL4** → **Experts**
@@ -122,27 +122,12 @@
 - **Trailing Stop**: Activates after price moves in your favor
 - **Break Even**: Moves stop to entry price after profit target reached
 
-## 🔒 License Management
-
-This EA includes a built-in license system:
-- Time-based license (expires after specified date)
-- License check performed at initialization and periodically
-- Displays contact information when license expires
-- Grace period warnings when near expiration
-
-### License Expiration
-When the license expires, the EA will:
-1. Display a warning message on the chart
-2. Show contact information in the Experts log
-3. Stop trading operations
-4. Continue to display the license message
-
 ## 🛠️ Technical Details
 
 ### Vortex Calculation
 The EA implements the exact Pine Script logic:
 
-```
+```pinescript
 TR = max(high, close[1]) - min(low, close[1])
 VM+ = sum(abs(high - low[1]), length)
 VM- = sum(abs(low - high[1]), length)
@@ -168,13 +153,12 @@ Enable `DebugMode = true` to see detailed logging:
 - Spread calculations
 - Signal condition results
 - Order execution details
-- License status
 - Time filter status
 ```
 
 ## ⚠️ Important Notes
 
-1. **Not a free product** - This is a commercial EA with license management
+1. **Test on Demo First** - Always test on a demo account before live trading
 2. **Data Quality** - Backtesting requires high-quality historical data
 3. **Broker Compatibility** - Ensure your broker allows Expert Advisors
 4. **Risk Management** - Always use appropriate risk management
@@ -186,7 +170,6 @@ Enable `DebugMode = true` to see detailed logging:
 
 #### EA doesn't trade
 - Check `DebugMode` for error messages
-- Verify license is valid
 - Ensure time/day filters allow trading
 - Check spread is within limits
 - Verify sufficient bars for calculation
@@ -203,21 +186,66 @@ Enable `DebugMode = true` to see detailed logging:
 - Check account balance
 - Ensure trading context is not busy
 
-## 📞 Support
+## 🤝 Contributing
+
+Contributions are welcome! Here's how you can help:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+### Development Guidelines
+- Follow MQL4 coding standards
+- Maintain backward compatibility
+- Add comments for complex logic
+- Test thoroughly before submitting
+- Update documentation accordingly
+
+## 📜 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+```
+MIT License
+
+Copyright (c) 2026 Hossein Parasteh
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## 📞 Contact
 
 - **Author**: Hossein Parasteh
 - **GitHub**: [@avangardistic](https://github.com/avangardistic)
-- **Email**: hossein.parasteh@example.com
+- **Email**: parasteh@gmail.com
 - **Telegram**: @avangardistic
 
 ## 📜 Version History
 
-### Version 2.60 (Current)
-- Added license management system
+### Version 2.60
+- Added time and day filters
 - Improved EMA calculation
 - Fixed array out of range errors
-- Added time and day filters
 - Optimized performance
+- MIT License
 
 ### Version 2.50
 - Fixed Vortex calculation logic
@@ -229,14 +257,11 @@ Enable `DebugMode = true` to see detailed logging:
 - Basic Vortex strategy implementation
 - Standard trade management
 
-## 📄 License
-
-This software is proprietary and protected by copyright law. Unauthorized distribution, modification, or use is strictly prohibited.
-
 ---
 
 **Disclaimer**: Trading foreign exchange on margin carries a high level of risk and may not be suitable for all investors. Past performance is not indicative of future results. The author is not responsible for any financial losses incurred while using this software.
 
 ---
 
-© 2026 Avangardistic. All Rights Reserved.
+Made with ❤️ by [Hossein Parasteh](https://github.com/avangardistic)
+```
